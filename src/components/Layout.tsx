@@ -7,27 +7,27 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="filled" data-pattern="grid">
       <header data-webild-section="Header">
         <NavbarDrift
-          brand="BGMI Elite"
+          brand="FORGE 3D"
           navItems={[
             {
-              name: "Formats",
+              name: "Equipment",
               href: "#services"
             },
             {
-              name: "Features",
+              name: "3D Specs",
               href: "#model"
             },
             {
-              name: "Passes",
+              name: "Packages",
               href: "#pricing"
             },
             {
-              name: "Crew",
+              name: "Engineers",
               href: "#team"
             }
           ]}
           primaryButton={{
-            text: "Join Match",
+            text: "Request Quote",
             href: "#contact"
           }}
         />
@@ -37,43 +37,43 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterDrift
-          brand="BGMI Elite"
-          note="Premier competitive mobile eSports platform for BGMI squads. Dominate custom lobbies, earn arena recognition, and compete in professional tournaments."
+          brand="FORGE 3D"
+          note="Commercial-grade 3D engineered strength equipment, power racks, cable systems, and custom gym outfits built for elite athletic facilities and high-performance training spaces."
           columns={[
             {
-              title: "Platform",
+              title: "Products",
               links: [
                 {
-                  text: "Arena Overview",
+                  text: "Power Stations",
                   href: "#home"
                 },
                 {
-                  text: "Tournament Formats",
+                  text: "Strength Line",
                   href: "#services"
                 },
                 {
-                  text: "Engine Capabilities",
+                  text: "3D Customizer",
                   href: "#model"
                 },
                 {
-                  text: "Pass Tiers",
+                  text: "Commercial Packages",
                   href: "#pricing"
                 }
               ]
             },
             {
-              title: "Community",
+              title: "Company",
               links: [
                 {
-                  text: "Tournament Staff",
+                  text: "Engineering Team",
                   href: "#team"
                 },
                 {
-                  text: "Player Reviews",
+                  text: "Facility Reviews",
                   href: "#testimonial"
                 },
                 {
-                  text: "Squad Registration",
+                  text: "Consultation & Quote",
                   href: "#contact"
                 }
               ]
@@ -82,21 +82,21 @@ export default function Layout() {
               title: "Contact",
               links: [
                 {
-                  text: "support@bgmielite.gg",
-                  href: "mailto:support@bgmielite.gg"
+                  text: "sales@forge3dgym.com",
+                  href: "mailto:sales@forge3dgym.com"
                 },
                 {
-                  text: "+91 98765 43210",
-                  href: "tel:+919876543210"
+                  text: "+1 (800) 555-FORGE",
+                  href: "tel:+18005553674"
                 },
                 {
-                  text: "Discord Arena",
+                  text: "3D Showroom HQ",
                   href: "#"
                 }
               ]
             }
           ]}
-          copyright="© 2026 BGMI Elite. All rights reserved."
+          copyright="© 2026 FORGE 3D Gym Equipment. All rights reserved."
         />
       </footer>
     </div>
