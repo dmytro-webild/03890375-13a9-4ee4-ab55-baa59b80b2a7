@@ -10,15 +10,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #faf4ec;
-  --primary-cta-text: #070504;
-  --secondary-cta: #14100c;
-  --secondary-cta-text: #faf4ec;
-  --background-accent: #ffb547;
+  --primary-cta: #ff4500;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #1a1e26;
+  --secondary-cta-text: #ffffff;
+  --background-accent: #ff5500;
 
-  --background: #070504;
-  --foreground: #faf4ec;
-  --card: #fcfaf7;
+  --background: #090a0c;
+  --foreground: #f3f4f6;
+  --card: #13161c;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,25 +26,25 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #17120e;
-  --muted-foreground: #aba297;
+  --muted: #171a21;
+  --muted-foreground: #9ca3af;
   --accent: var(--background-accent);
-  --accent-foreground: #070504;
-  --deep: #040302;
-  --deep-foreground: #faf4ec;
-  --destructive: #ff6b6b;
-  --destructive-foreground: #020405;
-  --border: #302a24;
-  --input: #252b2c;
+  --accent-foreground: #ffffff;
+  --deep: #050507;
+  --deep-foreground: #f3f4f6;
+  --destructive: #ff3b30;
+  --destructive-foreground: #ffffff;
+  --border: #242832;
+  --input: #1a1e26;
   --ring: var(--primary-cta);
 
-  --particle-a: #ffc266;
-  --particle-b: #ff6a3d;
-  --particle-c: #ffd9a0;
-  --particle-d: #ff8f4f;
-  --aurora-1: #5c3410;
-  --aurora-2: #7a4a1a;
-  --aurora-3: #3d1f3a;
+  --particle-a: #ff4500;
+  --particle-b: #ff7700;
+  --particle-c: #ff2200;
+  --particle-d: #ffaa00;
+  --aurora-1: #4a1200;
+  --aurora-2: #2a1810;
+  --aurora-3: #1a0a20;
 
   --font-heading: "Unbounded", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -172,26 +172,26 @@
   }
 
   .btn-primary {
-    background: #ffffff;
-    color: var(--primary-foreground);
+    background: var(--primary-cta);
+    color: var(--primary-cta-text);
   }
 
   .btn-primary:hover,
   .btn-primary:focus-visible {
-    background: #dcdcdc;
+    background: #e03d00;
     outline: none;
   }
 
   .btn-secondary {
     background: transparent;
-    color: #ffffff;
-    box-shadow: inset 0 0 0 1px #ffffff;
+    color: var(--foreground);
+    box-shadow: inset 0 0 0 1px var(--border);
   }
 
   .btn-secondary:hover,
   .btn-secondary:focus-visible {
-    background: #ffffff;
-    color: var(--primary-foreground);
+    background: var(--secondary-cta);
+    color: var(--secondary-cta-text);
     outline: none;
   }
 

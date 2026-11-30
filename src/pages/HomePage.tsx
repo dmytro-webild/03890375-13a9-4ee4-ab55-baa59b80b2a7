@@ -5,134 +5,162 @@ import PricingGlassTiers from "@/components/sections/pricing/PricingGlassTiers";
 import TeamTintPortraits from "@/components/sections/team/TeamTintPortraits";
 import TestimonialPaperCarousel from "@/components/sections/testimonial/TestimonialPaperCarousel";
 import ContactInlineField from "@/components/sections/contact/ContactInlineField";
-import ParticleDriftStage from "@/components/kit/ParticleDriftStage";
+import ModelStage from "@/components/kit/ModelStage";
+import GymPowerStation from "@/components/models/GymPowerStation";
 import LoaderParticleCount from "@/components/loaders/LoaderParticleCount";
 
 export default function HomePage() {
   return (
     <>
-      <ParticleDriftStage
-        variant="prism"
-      />
+      <ModelStage model={<GymPowerStation color="rgb(255, 69, 0)" />} />
 
       <LoaderParticleCount
-        brand="BGMI Elite"
-        label="Initializing Arena"
+        brand="FORGE 3D"
+        label="Initializing 3D Machinery"
         introDelay={1.4}
       />
 
-      <div id="home" data-webild-section="HeroDrift" data-webild-section-id="HeroDrift-1" data-section="home">
+      <div
+        id="home"
+        data-webild-section="HeroDrift"
+        data-webild-section-id="HeroDrift-1"
+        data-section="home"
+        data-model='[{"x":0.35,"y":0,"ry":-30,"scale":1.05}]'
+      >
         <HeroDrift
-          title="Dominate the Arena"
-          description="Compete in high-stakes BGMI tournaments, track real-time match stats, and rise through ranks against top mobile players."
+          title="ENGINEERED FOR EXTREME STRENGTH"
+          description="Commercial-grade 3D power racks, dual cable systems, and custom strength rigs built with precision 11-gauge steel."
           tags={[
-            "Pro Tournaments",
-            "Real-Time Stats",
-            "BGMI Esports"
+            "11-Gauge Steel",
+            "1,500 LB Rated",
+            "Dual Pulley Rigs"
           ]}
           primaryButton={{
-            text: "Join Match",
-            href: "#pricing"
+            text: "Explore Lineup",
+            href: "#services"
           }}
           introDelay={1.4}
         />
       </div>
 
-      <div id="services" data-webild-section="ServicesTiltCards" data-webild-section-id="ServicesTiltCards-1" data-section="services">
+      <div
+        id="services"
+        data-webild-section="ServicesTiltCards"
+        data-webild-section-id="ServicesTiltCards-1"
+        data-section="services"
+        data-model='[{"x":-0.42,"y":0,"ry":45,"scale":1.1}]'
+      >
         <ServicesTiltCards
-          tag="TOURNAMENT MODES"
-          title="Choose your drop zone"
+          tag="PRODUCT LINEUP"
+          title="Heavy-duty commercial machines"
           items={[
             {
-              title: "Ranked Solo",
-              description: "Prove your individual gunplay and circle positioning in lone survival queues.",
-              imageSrc: "https://img.b2bpic.net/free-photo/happy-curly-guy-playing-video-game-mobile-phone-watching-video-smartphone-screen-smiling-standing-white-background_176420-49477.jpg",
-              imageAlt: "Happy curly guy playing video game on mobile phone watching video on smartphone screen and smiling standing over white background",
+              title: "Titan Power Rack",
+              description: "Modular 4-post power cage with multi-grip pull-up bar, magnetic J-cups, and integrated cable attachments.",
+              imageSrc: "https://images.pexels.com/photos/19025670/pexels-photo-19025670.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Heavy duty gym barbell rack",
               href: "#model",
-              linkText: "View solo rules"
+              linkText: "Inspect 3D Rack"
             },
             {
-              title: "Squad Warfare",
-              description: "Coordinate tactical pushes and rotations with your four-person roster.",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-beautiful-couple-having-great-time_273609-36713.jpg",
-              imageAlt: "Young beautiful couple having a great time",
+              title: "Vanguard Cable Station",
+              description: "Dual weight stack pulley system with 2:1 ratio, 18 vertical adjustments, and aircraft-grade steel cables.",
+              imageSrc: "https://images.pexels.com/photos/3888409/pexels-photo-3888409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Cable crossover gym machine",
               href: "#model",
-              linkText: "View squad rules"
+              linkText: "Inspect Pulley Rigs"
             },
             {
-              title: "Clans League",
-              description: "Represent your clan in structured seasonal weekend points tables.",
-              imageSrc: "https://img.b2bpic.net/free-photo/gradient-illuminated-neon-gaming-desk-setup-with-keyboard_23-2149529414.jpg",
-              imageAlt: "Gradient illuminated neon gaming desk setup with keyboard",
+              title: "Apex Utility Bench",
+              description: "7-position incline workout bench rated for 1,000 lbs with antimicrobial vinyl and rear transport wheels.",
+              imageSrc: "https://images.pexels.com/photos/6922167/pexels-photo-6922167.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Adjustable gym bench",
               href: "#model",
-              linkText: "View clan standings"
+              linkText: "Inspect Bench Specs"
             }
           ]}
-          linkText="Explore formats"
+          linkText="Download full catalog"
         />
       </div>
 
-      <div id="model" data-webild-section="AboutParticleShape" data-webild-section-id="AboutParticleShape-1" data-section="model">
+      <div
+        id="model"
+        data-webild-section="AboutParticleShape"
+        data-webild-section-id="AboutParticleShape-1"
+        data-section="model"
+        data-model='[{"x":0,"y":0.05,"ry":130,"explode":0.85,"spread":0.7,"scale":1.2}]'
+      >
         <AboutParticleShape
-          title="Engineered for victory"
-          description="Tools and match features built to support serious competitive gaming."
-          note="Dedicated high tickrate server infrastructure."
-          hint="Hover to inspect"
-          touchHint="Drag to rotate"
+          title="CAD Precision & 3D Engineering"
+          description="Every machine component is FEA stress-tested to ensure zero frame flex under extreme heavy loads."
+          note="Laser-cut height indicators & solid chrome guide rods."
+          hint="Hover to inspect internal assembly"
+          touchHint="Drag to rotate 3D machine"
           primaryButton={{
-            text: "View Passes",
+            text: "View Commercial Tiers",
             href: "#pricing"
           }}
         />
       </div>
 
-      <div id="pricing" data-webild-section="PricingGlassTiers" data-webild-section-id="PricingGlassTiers-1" data-section="pricing">
+      <div
+        id="pricing"
+        data-webild-section="PricingGlassTiers"
+        data-webild-section-id="PricingGlassTiers-1"
+        data-section="pricing"
+        data-model='[{"x":0.44,"y":-0.05,"ry":-65,"scale":1.0}]'
+      >
         <PricingGlassTiers
-          tag="ENTRY TIERS"
-          title="Pick your competitive pass"
+          tag="COMMERCIAL PACKAGES"
+          title="Facility outfitting options"
           items={[
             {
-              title: "Free Pass",
-              price: "₹0",
-              period: "per month",
-              description: "Entry level rank access for solo players.",
+              title: "Studio Rig",
+              price: "$2,499",
+              period: "per station",
+              description: "Ideal for boutique training studios and personal home gyms.",
               features: [
-                "Solo scrim access",
-                "Standard stats tracking",
-                "Community lobby entry"
+                "4-Post Heavy Power Rack",
+                "Adjustable Utility Bench",
+                "230 LB Bumper Plate Set",
+                "10-Year Frame Warranty"
               ],
               button: {
-                text: "Get started",
+                text: "Get Quote",
                 href: "#contact"
               }
             },
             {
-              title: "Pro Pass",
-              price: "₹499",
-              period: "per month",
-              description: "Full access to weekly cash tournaments.",
+              title: "Athletic Pro",
+              price: "$4,999",
+              period: "per station",
+              description: "Full commercial setup for high school & collegiate weight rooms.",
               features: [
-                "Squad tournament queues",
-                "Cash prize eligibility",
-                "Priority match support"
+                "Dual Cable Power Station",
+                "Pro Adjustable Incline Bench",
+                "450 LB Urethane Plate Set",
+                "Multi-Grip Pull-Up Bar",
+                "Lifetime Commercial Warranty"
               ],
               button: {
-                text: "Join Pro",
+                text: "Order Pro Package",
                 href: "#contact"
               }
             },
             {
-              title: "Elite Pass",
-              price: "₹1,499",
-              period: "per month",
-              description: "Complete tournament and clan hosting tools.",
+              title: "Performance Center",
+              price: "$9,899",
+              period: "per station",
+              description: "Custom branded multi-station rig for professional sports clubs.",
               features: [
-                "Unlimited event passes",
-                "Clan league slotting",
-                "1-on-1 replay breakdown"
+                "4-Station Connected Cable Rig",
+                "Dual 250 LB Weight Stacks",
+                "Custom Color Powder Coat",
+                "Laser-Cut Brand Nameplate",
+                "White-Glove Onsite Assembly"
               ],
               button: {
-                text: "Join Elite",
+                text: "Custom Design Consultation",
                 href: "#contact"
               }
             }
@@ -140,105 +168,109 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="team" data-webild-section="TeamTintPortraits" data-webild-section-id="TeamTintPortraits-1" data-section="team">
+      <div
+        id="team"
+        data-webild-section="TeamTintPortraits"
+        data-webild-section-id="TeamTintPortraits-1"
+        data-section="team"
+        data-model='[{"x":-0.45,"y":0,"ry":20,"scale":0.95}]'
+      >
         <TeamTintPortraits
-          tag="Tournament Staff"
-          title="Managed by veterans"
+          tag="ENGINEERING & DESIGN"
+          title="Built by biomechanics experts"
           items={[
             {
-              name: "James Bennett",
-              role: "Tournament Director",
-              imageSrc: "https://img.b2bpic.net/free-photo/positive-man-with-toothy-smiles-listens-favorite-audio-track-via-headphones-looks-away-thoughtfully-dressed-casual-t-shirt-poses-against-dark-green-wall_273609-44533.jpg",
-              imageAlt: "Positive man with toothy smiles listens to favorite audio track via headphones looks away thoughtfully dressed in casual t shirt poses against dark green wall"
+              name: "Marcus Vance",
+              role: "Chief Structural Engineer",
+              imageSrc: "https://images.pexels.com/photos/27684596/pexels-photo-27684596.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Marcus Vance structural engineer"
             },
             {
-              name: "Rachel Patel",
-              role: "League Manager",
-              imageSrc: "https://img.b2bpic.net/free-photo/old-woman-listening-music_1194-962.jpg",
-              imageAlt: "Old woman listening music"
+              name: "Dr. Elena Rostova",
+              role: "Head of Biomechanics",
+              imageSrc: "https://images.pexels.com/photos/7153874/pexels-photo-7153874.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Dr. Elena Rostova biomechanics specialist"
             },
             {
-              name: "Owen Hayes",
-              role: "Lead Referee",
-              imageSrc: "https://img.b2bpic.net/free-photo/joyful-young-handsome-caucasian-man-wearing-headphones-listening-music-with-closed-eyes-raised-fists-isolated-white_141793-84243.jpg",
-              imageAlt: "Joyful young handsome caucasian man wearing headphones listening to music with closed eyes and raised fists isolated on white"
+              name: "David Sterling",
+              role: "Industrial Design Director",
+              imageSrc: "https://images.pexels.com/photos/3856091/pexels-photo-3856091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "David Sterling industrial designer"
             },
             {
-              name: "Olivia Shaw",
-              role: "Anti-Cheat Specialist",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-pensive-mature-woman-working-laptop-cafe_1262-18994.jpg",
-              imageAlt: "Portrait of pensive mature woman working at laptop in cafe"
+              name: "Sarah Jenkins",
+              role: "Manufacturing Quality Lead",
+              imageSrc: "https://images.pexels.com/photos/9065270/pexels-photo-9065270.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "Sarah Jenkins quality lead"
             },
             {
-              name: "Nathan Foster",
-              role: "Operations Head",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-sporty-man-wearing-sportswear-headband-with-headphones-surprised_141793-37324.jpg",
-              imageAlt: "Young sporty man wearing sportswear and headband with headphones surprised "
+              name: "James Thorne",
+              role: "Commercial Operations",
+              imageSrc: "https://images.pexels.com/photos/262391/pexels-photo-262391.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageAlt: "James Thorne commercial lead"
             },
             {
-              name: "Natalie Hughes",
-              role: "Player Relations Lead",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-woman-sitting-armchair-talking-with-telephone-serious-business_114579-49674.jpg",
-              imageAlt: "Young stylish woman sitting in armchair talking with telephone for serious business."
+              name: "Maya Lin",
+              role: "Custom Rigs Specialist",
+              imageSrc: "https://picsum.photos/seed/391192489/1200/800",
+              imageAlt: "Maya Lin custom rigs specialist"
             }
           ]}
         />
       </div>
 
-      <div id="testimonial" data-webild-section="TestimonialPaperCarousel" data-webild-section-id="TestimonialPaperCarousel-1" data-section="testimonial">
+      <div
+        id="testimonial"
+        data-webild-section="TestimonialPaperCarousel"
+        data-webild-section-id="TestimonialPaperCarousel-1"
+        data-section="testimonial"
+        data-model='[{"x":0.38,"y":0,"ry":180,"scale":1.05}]'
+      >
         <TestimonialPaperCarousel
-          tag="PLAYER FEEDBACK"
-          title="Voices of the Arena"
+          tag="FACILITY REVIEWS"
+          title="Trusted by elite gyms & strength coaches"
           items={[
             {
-              quote: "BGMI Elite has delivered the best tournament experience so far with anti-cheat checks and clean lobbies.",
-              name: "Natalie Hughes",
-              role: "Pro BGMI Player",
-              imageSrc: "https://img.b2bpic.net/free-photo/man-watching-streaming-service-his-phone_23-2149047360.jpg",
-              imageAlt: "Man watching streaming service on his phone"
+              quote: "The structural rigidity of FORGE 3D power stations is unmatched. Even under 800 lb squat loads, there is zero frame flex.",
+              name: "Coach Brandon Miller",
+              role: "Director of Athletic Performance",
+              imageSrc: "https://picsum.photos/seed/1467591401/1200/800",
+              imageAlt: "Coach Brandon Miller portrait"
             },
             {
-              quote: "Fair play is guaranteed every season. The bracket progression and referee updates keep every match clean.",
-              name: "Nathan Foster",
-              role: "Esports Clan Leader",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-portrait-beautiful-young-brunette-woman_273609-36665.jpg",
-              imageAlt: "Close up portrait of beautiful young brunette woman"
+              quote: "The 3D exploded interactive models made facility planning effortless. We outfitted our entire 10,000 sq ft weight room seamlessly.",
+              name: "Jessica Rivera",
+              role: "Commercial Gym Owner",
+              imageSrc: "https://picsum.photos/seed/92602999/1200/800",
+              imageAlt: "Jessica Rivera gym owner portrait"
             },
             {
-              quote: "The tournament platform is smooth and lag free. Joining custom room matches with my squad takes seconds.",
-              name: "Olivia Shaw",
-              role: "Competitive Squad Captain",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-gamer-competing-pvp-online-multiplayer-game-using-mic_482257-116047.jpg",
-              imageAlt: "Close up of gamer competing in PvP online multiplayer game using mic"
-            },
-            {
-              quote: "Highly competitive and professional match hosting. These organized tournaments consistently bring out the top teams.",
-              name: "Owen Hayes",
-              role: "Mobile Esports Streamer",
-              imageSrc: "https://img.b2bpic.net/free-photo/lifestyle-concept-carefree-guy-with-red-hair-dancing-having-fun-listening-music-headphones-st_1258-144860.jpg",
-              imageAlt: "Lifestyle concept carefree guy with red hair dancing and having fun listening music in headphones st"
-            },
-            {
-              quote: "Easy to enter custom matches and test squad tactics against the strongest players across the entire circuit.",
-              name: "Rachel Patel",
-              role: "Scrum Cup Winner",
-              imageSrc: "https://img.b2bpic.net/free-photo/sideways-man-sitting-couch-with-tablet_23-2148823464.jpg",
-              imageAlt: "Sideways man sitting on the couch with a tablet"
+              quote: "Smooth cable travel and bulletproof laser-cut steel posts. Our members love the custom powder coat finish.",
+              name: "Derek Hayes",
+              role: "Head Strength & Conditioning Coach",
+              imageSrc: "https://picsum.photos/seed/1292745973/1200/800",
+              imageAlt: "Derek Hayes strength coach portrait"
             }
           ]}
         />
       </div>
 
-      <div id="contact" data-webild-section="ContactInlineField" data-webild-section-id="ContactInlineField-1" data-section="contact">
+      <div
+        id="contact"
+        data-webild-section="ContactInlineField"
+        data-webild-section-id="ContactInlineField-1"
+        data-section="contact"
+        data-model='[{"x":0,"y":-0.15,"ry":0,"scale":0.9}]'
+      >
         <ContactInlineField
-          title="Claim your slot."
-          namePlaceholder="Leader name"
-          emailPlaceholder="Player email"
-          buttonText="Register squad"
-          successText="Spot reserved! We sent match details to your squad email."
-          errorText="Please enter a valid player email to join."
-          sendingText="Registering..."
-          sendErrorText="Registration failed. Try again."
+          title="Request a custom 3D gym layout & pricing."
+          namePlaceholder="Facility / Organization name"
+          emailPlaceholder="Work email address"
+          buttonText="Request 3D Consultation"
+          successText="Consultation request received! A FORGE 3D specialist will contact you within 24 hours."
+          errorText="Please enter a valid work email."
+          sendingText="Submitting request..."
+          sendErrorText="Request failed. Please try again."
         />
       </div>
     </>
